@@ -1,0 +1,28 @@
+GET http://localhost:5164/games
+###
+GET http://localhost:5164/games/7
+
+###
+POST http://localhost:5164/games
+Content-Type: application/json
+
+{
+    "name" : "",
+    "genre" : "Soccer",
+    "price" : 20.99,
+    "releaseDate" : "2025-02-19"
+}
+
+###
+PUT http://localhost:5164/games/4
+Content-Type: application/json
+
+{
+  "name": "FIFA 2025",
+  "genre": "Soccer",
+  "price": 20.99,
+  "releaseDate": "2025-02-19"
+}
+
+###
+DELETE http://localhost:5164/games/1
